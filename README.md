@@ -33,7 +33,7 @@ Il te faut :
 
 **Télécharge ces deux choses :**
 
-- **STRYXOS** (fichier ZIP) : [Releases](https://github.com/Yuzoky/stryxos-mises-a-jour/releases)
+- **STRYXOS** (fichier ZIP, 1 Go) : [Télécharger la V1 bêta](https://github.com/Yuzoky/stryxos-mises-a-jour/releases/download/v1-beta/STRYXOS-V1-beta.zip)
 - **Rufus** (gratuit) : [rufus.ie](https://rufus.ie/fr/)
 
 **Prépare la clé :**
