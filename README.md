@@ -1,14 +1,15 @@
-<p align="center"><img src="images/installation.jpg" width="720" alt="L'écran d'accueil de l'installation de STRYXOS"></p>
+<p align="center"><img src="images/bienvenue.jpg" width="720" alt="L'écran de bienvenue de STRYXOS"></p>
 
 <h1 align="center">STRYXOS</h1>
 <p align="center"><b>Windows 11, en verre et en étoiles.</b><br>Un Windows pensé pour jouer : beau, léger, et réglé dès le premier démarrage.</p>
 
-> **La première version arrive.** Elle passe ses derniers essais. Le fichier à télécharger apparaîtra dans [Releases](https://github.com/Yuzoky/stryxos-mises-a-jour/releases). Avant ça, il n'y a rien à installer ici.
+> [!WARNING]
+> **C'est une bêta.** Elle a été essayée dans un PC virtuel, **pas encore sur un vrai PC**. Installe-la sur un PC qui ne craint rien, pas sur ton PC principal. Un souci ? [Dis-le ici](https://github.com/Yuzoky/stryxos-mises-a-jour/issues).
 
 ## Ce que c'est
 
 - Une barre, un menu, des réglages et un explorateur de fichiers à nous, tous dans le même style.
-- Une installation simple : ton clavier est reconnu avec deux touches, et tu peux te passer de compte Microsoft.
+- Une installation à nous, de la clé jusqu'au bureau : clavier reconnu avec deux touches, compte Microsoft facultatif, ton style, tes applis.
 - Des fonds d'écran qui bougent, des thèmes à mélanger, et les réglages utiles aux jeux.
 - Les mises à jour en un bouton, **sans réinstaller Windows** et sans toucher à tes fichiers.
 
@@ -57,11 +58,30 @@ Prends le fichier ISO sur [le site de Microsoft](https://www.microsoft.com/fr-fr
 
 ## 2. Installer
 
-1. Laisse la clé branchée et redémarre le PC.
-2. Dès qu'il s'allume, appuie plusieurs fois sur la touche du menu de démarrage : souvent **F11**, **F12**, **F8** ou **Échap** selon la marque. Choisis la clé USB.
-3. Suis les écrans : ton clavier, ton compte, puis **le disque à effacer**. Lis bien son nom. Rien n'est effacé avant ta confirmation.
-4. Laisse le PC faire. Il redémarre plusieurs fois.
-5. Branche un câble Internet ou choisis ton Wi-Fi. C'est prêt.
+1. Débranche tes autres disques si tu peux : un disque débranché ne peut pas être effacé par erreur.
+2. Laisse la clé branchée et redémarre le PC. Appuie plusieurs fois sur la touche du menu de démarrage : souvent **F11**, **F12**, **F8** ou **Échap**. Choisis la clé USB.
+3. L'installation de STRYXOS s'ouvre. Elle te guide, une page à la fois :
+   - **ton clavier** : appuie sur deux touches, elle le reconnaît ;
+   - **ton compte** : sans compte Microsoft (juste ton nom), ou avec ;
+   - **la licence de Windows**, à lire et à accepter ;
+   - **le disque** : les disques en USB ne sont jamais proposés ;
+   - **l'édition** : choisis celle de ta licence, Famille ou Professionnel.
+
+| Ton compte | Le disque |
+|---|---|
+| ![Choix du compte](images/compte.jpg) | ![Choix du disque](images/disque.jpg) |
+
+> [!CAUTION]
+> Quand tu cliques sur **Effacer et installer**, tout ce qu'il y a sur le disque choisi est perdu pour toujours. Relis son nom avant de cocher la case.
+
+4. Laisse le PC faire : il copie Windows, puis redémarre plusieurs fois. **Laisse la clé branchée** pendant la copie. Entre deux, l'écran peut rester noir un moment. Si l'écran « Windows est déjà copié » revient plusieurs fois, retire la clé et clique sur **Continuer**.
+5. STRYXOS t'accueille : ton style, tes applis, et c'est prêt.
+
+Avec un compte Microsoft, les pages de connexion sont celles de Microsoft : on ne peut pas les remplacer.
+
+| La copie | Ton bureau |
+|---|---|
+| ![La copie de Windows](images/copie.jpg) | ![Le bureau de STRYXOS](images/bureau.jpg) |
 
 ## Mettre à jour
 
@@ -73,5 +93,6 @@ Chaque mise à jour est signée. STRYXOS refuse un fichier qui ne vient pas de n
 
 - Windows appartient à Microsoft. STRYXOS n'est pas un produit Microsoft, ne contient pas Windows et ne donne pas de licence.
 - L'antivirus et les mises à jour de Windows restent allumés.
-- C'est un projet jeune : essaie-le d'abord sur un PC qui ne craint rien.
+- Pas encore dans la bêta : l'overclock, les ventilateurs et ton PC en 3D. Ils arriveront par mise à jour.
+- Windows peut afficher « Éditeur inconnu » : STRYXOS n'a pas encore de signature payante.
 - Un souci ? Écris-le dans [Issues](https://github.com/Yuzoky/stryxos-mises-a-jour/issues), avec une photo de l'écran.
