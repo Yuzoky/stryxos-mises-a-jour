@@ -137,6 +137,8 @@ Avec un compte Microsoft, les pages de connexion sont celles de Microsoft : on n
 
 **Réglages**, tout en bas : **Mise à jour STRYXOS**. Un clic, et c'est fait. Tes réglages, tes jeux et tes fichiers ne bougent pas, et tu peux revenir à la version d'avant.
 
+**La dernière version est la V2 bêta.** La clé pose la V1 bêta : une fois sur ton bureau, fais cette mise à jour, et tu as la V2 bêta.
+
 Chaque mise à jour est signée. STRYXOS refuse un fichier qui ne vient pas de nous.
 
 ## Bon à savoir
@@ -145,4 +147,6 @@ Chaque mise à jour est signée. STRYXOS refuse un fichier qui ne vient pas de n
 - L'antivirus et les mises à jour de Windows restent allumés.
 - Pas encore dans la bêta : l'overclock, les ventilateurs et ton PC en 3D. Ils arriveront par mise à jour.
 - Windows peut afficher « Éditeur inconnu » : STRYXOS n'a pas encore de signature payante.
+- Sur un Windows neuf, la protection « Contrôle intelligent des applications » peut empêcher STRYXOS de s'ouvrir si elle s'allume. **Réglages**, **Compte et sécurité**, **Protection** te dit où elle en est (à partir de la V2 bêta). STRYXOS n'y touche jamais : c'est toi qui choisis.
+- Défaut connu : dans un PC virtuel avec plusieurs processeurs, l'écran se fige parfois au démarrage. On cherche la cause.
 - Un souci ? Écris-le dans [Issues](https://github.com/Yuzoky/stryxos-mises-a-jour/issues), avec une photo de l'écran.
