@@ -56,10 +56,60 @@ Tu dois voir `autounattend.xml` et le dossier `stryxos` dès que tu ouvres la cl
 Prends le fichier ISO sur [le site de Microsoft](https://www.microsoft.com/fr-fr/software-download/windows11), puis choisis-le avec **Sélection** dans Rufus. Le reste ne change pas.
 </details>
 
-## 2. Installer
+## 2. Démarrer sur la clé USB
 
-1. Débranche tes autres disques si tu peux : un disque débranché ne peut pas être effacé par erreur.
-2. Laisse la clé branchée et redémarre le PC. Appuie plusieurs fois sur la touche du menu de démarrage : souvent **F11**, **F12**, **F8** ou **Échap**. Choisis la clé USB.
+Le plus souvent, **tu n'as rien à régler dans le BIOS**. Il faut juste dire au PC de démarrer sur la clé, une seule fois.
+
+**Le plus simple, depuis Windows :**
+
+1. Laisse la clé branchée.
+2. Menu Démarrer, bouton Marche/Arrêt, puis garde la touche **Maj** enfoncée et clique sur **Redémarrer**.
+3. Un écran bleu s'ouvre : clique sur **Utiliser un périphérique**.
+4. Choisis ta clé. Elle peut s'appeler « USB », « UEFI », ou porter le nom de sa marque.
+
+**Si tu ne vois pas « Utiliser un périphérique » :**
+
+1. Éteins le PC, clé branchée.
+2. Rallume-le et tapote tout de suite la touche de ta marque, plusieurs fois par seconde.
+3. Un petit menu s'ouvre. Choisis ta clé avec les flèches, puis Entrée. Si elle apparaît deux fois, prends la ligne qui commence par **UEFI**.
+
+| Ta carte mère ou ton portable | Menu pour choisir la clé | Entrer dans le BIOS |
+|---|---|---|
+| MSI | F11 | Suppr |
+| ASUS, PC fixe | F8 | Suppr ou F2 |
+| ASUS, portable | Échap | F2 |
+| Gigabyte | F12 | Suppr |
+| ASRock | F11 | F2 ou Suppr |
+| HP | Échap, puis F9 | Échap, puis F10 |
+| Dell | F12 | F2 |
+| Lenovo | F12 | F1 ou F2 |
+| Acer | F12 | F2 |
+
+La touche peut changer d'un modèle à l'autre : regarde ce qui est écrit en bas de l'écran à l'allumage. Sur un portable, essaie aussi avec **Fn**. Chez Acer, F12 est parfois éteint : entre dans le BIOS et mets « F12 Boot Menu » sur **Enabled**.
+
+<details><summary><b>La clé n'apparaît pas, ou l'installation refuse ce PC : quoi vérifier dans le BIOS</b></summary>
+
+Essaie d'abord une autre prise USB, directement sur le PC, sans rallonge. Ensuite, entre dans le BIOS et regarde seulement ces trois réglages. Leur nom change selon la marque.
+
+| Réglage | Ce qu'il faut | Où il se trouve souvent |
+|---|---|---|
+| Mode de démarrage | **UEFI**. « CSM » ou « Legacy » sur **Disabled** | Boot |
+| TPM 2.0 | **Enabled**. Il s'appelle « fTPM » chez AMD, « PTT » chez Intel | Security, Advanced ou Trusted Computing |
+| Secure Boot | **Enabled** | Boot ou Security |
+
+- Enregistre et quitte avec **F10**, puis recommence l'étape 2.
+- **Ton disque est chiffré (BitLocker) ?** Note sa clé de récupération avant de changer un réglage : Windows peut la demander ensuite.
+- **Ton Windows actuel ne démarre plus après avoir coupé CSM ?** Il était installé à l'ancienne. Remets CSM comme avant et il repart.
+- **Un message parle de « Secure Boot Violation » ?** Certaines cartes mères refusent la clé de Rufus. Mets Secure Boot sur Disabled le temps de l'installation, puis **remets-le sur Enabled juste après** : des jeux comme VALORANT peuvent en avoir besoin.
+- **Ne touche à rien d'autre.** Surtout pas aux tensions, au mode SATA ou RAID, ni à « Clear TPM ».
+
+Perdu ? Quitte sans enregistrer : choisis « Discard changes » ou « Exit without saving ». Rien n'aura changé.
+</details>
+
+## 3. Installer
+
+1. Débranche tes autres disques si tu peux, PC éteint : un disque débranché ne peut pas être effacé par erreur.
+2. Démarre sur la clé USB, comme expliqué juste au-dessus.
 3. L'installation de STRYXOS s'ouvre. Elle te guide, une page à la fois :
    - **ton clavier** : appuie sur deux touches, elle le reconnaît ;
    - **ton compte** : sans compte Microsoft (juste ton nom), ou avec ;
