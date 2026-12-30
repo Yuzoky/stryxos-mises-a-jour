@@ -4,7 +4,7 @@
 <p align="center"><b>Windows 11, en verre et en étoiles.</b><br>Un Windows pensé pour jouer : beau, léger, et réglé dès le premier démarrage.</p>
 
 > [!WARNING]
-> **C'est une bêta.** Elle a été essayée dans un PC virtuel, **pas encore sur un vrai PC**. Installe-la sur un PC qui ne craint rien, pas sur ton PC principal. Un souci ? [Dis-le ici](https://github.com/Yuzoky/stryxos-mises-a-jour/issues).
+> **C'est une bêta.** Elle a surtout été essayée dans un PC virtuel, et **installée sur un seul vrai PC** pour l'instant. Installe-la sur un PC qui ne craint rien, pas sur ton PC principal. Un souci ? [Dis-le ici](https://github.com/Yuzoky/stryxos-mises-a-jour/issues).
 
 ## Ce que c'est
 
@@ -137,7 +137,9 @@ Avec un compte Microsoft, les pages de connexion sont celles de Microsoft : on n
 
 **Réglages**, tout en bas : **Mise à jour STRYXOS**. Un clic, et c'est fait. Tes réglages, tes jeux et tes fichiers ne bougent pas, et tu peux revenir à la version d'avant.
 
-**La dernière version est la V2 bêta.** La clé pose la V1 bêta : une fois sur ton bureau, fais cette mise à jour, et tu as la V2 bêta.
+**La dernière version est la V3 bêta.** La clé pose la V1 bêta : une fois sur ton bureau, fais cette mise à jour, et tu as la V3 bêta.
+
+Nouveau dans la V3 bêta : les mises à jour de Windows se posent depuis nos Réglages, et **Branchements** montre l'arrière de ton PC avec la meilleure prise pour chaque appareil (**Réglages**, **Mon PC**).
 
 Chaque mise à jour est signée. STRYXOS refuse un fichier qui ne vient pas de nous.
 
@@ -148,5 +150,5 @@ Chaque mise à jour est signée. STRYXOS refuse un fichier qui ne vient pas de n
 - Pas encore dans la bêta : l'overclock, les ventilateurs et ton PC en 3D. Ils arriveront par mise à jour.
 - Windows peut afficher « Éditeur inconnu » : STRYXOS n'a pas encore de signature payante.
 - Sur un Windows neuf, la protection « Contrôle intelligent des applications » peut empêcher STRYXOS de s'ouvrir si elle s'allume. **Réglages**, **Compte et sécurité**, **Protection** te dit où elle en est (à partir de la V2 bêta). STRYXOS n'y touche jamais : c'est toi qui choisis.
-- Défaut connu : dans un PC virtuel avec plusieurs processeurs, l'écran se fige parfois au démarrage. On cherche la cause.
+- Dans un PC virtuel VirtualBox avec plusieurs processeurs, l'écran peut se figer : ça vient de VirtualBox. Avec un seul processeur, on ne l'a jamais vu.
 - Un souci ? Écris-le dans [Issues](https://github.com/Yuzoky/stryxos-mises-a-jour/issues), avec une photo de l'écran.
