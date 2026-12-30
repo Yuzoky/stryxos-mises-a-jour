@@ -30,14 +30,28 @@ Il te faut :
 
 ## 1. Fabriquer la clé USB
 
-1. Télécharge le fichier de STRYXOS dans [Releases](https://github.com/Yuzoky/stryxos-mises-a-jour/releases), puis fais un clic droit dessus et **Extraire tout**.
-2. Télécharge Windows 11 chez Microsoft : [page officielle](https://www.microsoft.com/fr-fr/software-download/windows11), partie « Télécharger une image de disque (ISO) », en **Français**. Laisse le fichier dans tes Téléchargements.
-3. Branche la clé USB, et débranche les autres.
-4. Dans le dossier de STRYXOS, double-clique sur **Fabriquer la cle USB**, puis accepte la demande de Windows.
-5. Vérifie que c'est la bonne clé, tape son numéro, puis `OUI`, puis `EFFACER`.
-6. Attends le message vert « La clé STRYXOS est prête ». Compte 10 à 40 minutes.
+**Télécharge ces trois choses :**
 
-Windows peut afficher « Éditeur inconnu » : STRYXOS n'a pas encore de signature payante.
+| Quoi | Où |
+|---|---|
+| **Windows 11** (fichier ISO, en français) | [Le site de Microsoft](https://www.microsoft.com/fr-fr/software-download/windows11), partie « Télécharger une image de disque (ISO) » |
+| **Rufus** (gratuit) | [rufus.ie](https://rufus.ie/fr/) |
+| **STRYXOS** (fichier ZIP) | [Releases](https://github.com/Yuzoky/stryxos-mises-a-jour/releases) |
+
+**Mets Windows sur la clé :**
+
+1. Branche la clé USB et ouvre Rufus.
+2. **Périphérique** : choisis ta clé. Lis bien son nom, elle va être effacée.
+3. **Sélection** : choisis le fichier de Windows 11.
+4. Clique sur **Démarrer**. Si Rufus propose de personnaliser Windows, **décoche tout** et clique sur OK : STRYXOS s'en occupe.
+5. Attends « Prêt ».
+
+**Ajoute STRYXOS :**
+
+6. Clic droit sur le fichier ZIP de STRYXOS, puis **Extraire tout**.
+7. Copie **tout ce qu'il contient** sur la clé, à côté des fichiers de Windows. C'est fini.
+
+Tu dois voir `autounattend.xml` et le dossier `stryxos` dès que tu ouvres la clé, pas dans un autre dossier.
 
 ## 2. Installer
 
