@@ -137,9 +137,9 @@ Avec un compte Microsoft, les pages de connexion sont celles de Microsoft : on n
 
 **Réglages**, tout en bas : **Mise à jour STRYXOS**. Un clic, et c'est fait. Tes réglages, tes jeux et tes fichiers ne bougent pas, et tu peux revenir à la version d'avant.
 
-**La dernière version est la V3 bêta.** La clé pose la V1 bêta : une fois sur ton bureau, fais cette mise à jour, et tu as la V3 bêta.
+**La dernière version est la V4 bêta.** La clé pose la V1 bêta : une fois sur ton bureau, fais cette mise à jour, et tu as la V4 bêta. Fais-la quand tu ne joues pas. Ses nouveautés viennent d'être finies : elles ont été peu essayées sur de vrais PC.
 
-Nouveau dans la V3 bêta : les mises à jour de Windows se posent depuis nos Réglages, et **Branchements** montre l'arrière de ton PC avec la meilleure prise pour chaque appareil (**Réglages**, **Mon PC**).
+Nouveau dans la V4 bêta : **Passer au mieux** choisit la meilleure bande de ta box et règle ta carte Wi-Fi (**Réglages**, **Internet**), un test dit d'où viennent les pics de ping, une page cherche pourquoi un jeu refuse ton PC, une autre dit si ton BIOS est à jour, et **Alléger Windows** enlève ce qui est en trop. Si ta connexion se passe mal après « Passer au mieux », le bouton **Remettre** rend tes anciens réglages.
 
 Chaque mise à jour est signée. STRYXOS refuse un fichier qui ne vient pas de nous.
 
